@@ -19,4 +19,11 @@ export class AuthService {
     return this.http.post(`${this.apiUrl}/login`, user);
   }
 
+  forgotPassword(data: any): Observable<any> {
+    return this.http.post(`${this.apiUrl}/forgot-password`, data);
+  }
+
+  resetPassword(data: any): Observable<any> {
+    return this.http.post(`${this.apiUrl}/reset-password`, data);
+  }
 }
